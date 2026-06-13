@@ -1,0 +1,17 @@
+# Data Analysis Core
+numpy>=2.0
+scipy>=1.15
+scikit-learn>=1.6
+pandas>=2.2
+matplotlib>=3.10
+seaborn>=0.13
+statsmodels>=0.14
+
+# Jupyter Environment
+jupyter>=1.1
+jupyterlab>=4.5
+ipykernel>=7.0
+
+# Utilities (installed as dependencies)
+# python-dateutil, six, joblib, threadpoolctl, patsy, tzdata
+# pillow, fonttools, cycler, kiwisolver, contourpy, pyparsing
